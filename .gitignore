@@ -3,3 +3,4 @@ node_modules/
 *.log
 backend/node_modules/
 frontend/node_modules/
+config.bat
